@@ -1,0 +1,458 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+	--neutral-white: #fff;
+	--neutral-silver: #f5f7fa;
+	--neutral-grey-blue: #abbed1;
+	--neutral-l-grey: #89939e;
+	--neutral-grey: #717171;
+	--neutral-d-grey: #4d4d4d;
+	--neutral-black: #263238;
+	--neutral-white-stroke: #abbed1;
+	--brand-info: #2194f3;
+	--brand-secondary: #263238;
+	--brand-primary: #4caf4f;
+	--shade-s1: #43a046;
+	--shade-s2: #388e3b;
+	--shade-s3: #237d31;
+	--shade-s4: #1b5e1f;
+	--shade-s5: #103e13;
+	--tint-t1: #66bb69;
+	--tint-t2: #81c784;
+	--tint-t3: #a5d6a7;
+	--tint-t4: #c8e6c9;
+	--tint-t5: #e8f5e9;
+	--action-success: #2e7d31;
+	--action-error: #e53835;
+	--action-warning: #fbc02d;
+    --font-family: "Inter", sans-serif;
+    --second-family: "Montserrat", sans-serif;
+}
+
+/* common css */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: var(--font-family) ;
+    background-color: var(--neutral-silver);
+}
+ .align{
+    align-items: center;
+ }
+.justify{
+    justify-content: space-between;
+}
+.container{
+    max-width: 1150px;
+    margin: auto;
+}
+.row{
+    display: flex;
+   flex-wrap: wrap;
+}
+.btn{
+    border-radius: 6px;
+    padding: 14px 32px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 143%;
+    text-align: center;
+    color: var(--neutral-white);
+    background: var(--brand-primary);
+    transition: 0.60s;
+    margin-top: 32px;
+    display: inline-block;
+}
+/* common css */
+
+/* nav start */
+ nav{
+    padding: 15px 0;
+    background-color: var(--neutral-silver);
+ }
+.nav-list li{
+    display:inline-block;
+    padding: 0 25px;
+}
+
+.nav-list a{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #18191f;
+}
+.nav-list li:hover>a{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 150%;
+    color: #18191f;
+}
+.sign-in {
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-weight: 500;
+font-size: 14px;
+line-height: 143%;
+text-align: center;
+color: var(--brand-primary);
+background-color: var(--neutral-silver);
+transition: 0.60s;
+}
+
+
+.nav-btn .btn{
+   
+    padding: 10px 20px;
+    margin-top: 0;
+}
+/* nav and */
+
+
+/* bannar start */
+
+#bannar.row{
+    padding: 96px 0;
+  
+}
+#bannar{
+    padding: 96px 144px;
+    background-color: var(--neutral-silver);
+  
+}
+
+.bannarText{
+    width: 60%;
+}
+.bannarImg{
+    width: 40%;
+}
+.bannarImg img{
+    width: 100%;
+    text-align: center;
+    align-items: center;
+}
+.bannarText h2{
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 119%;
+    color: var(--neutral-d-grey);
+}
+span{
+    color: var(--brand-primary);
+}
+.bannarText p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--neutral-grey);
+}
+
+/* bannar and */
+
+/* client start */
+#client{
+    background-color: var(--neutral-white);
+}
+
+#client .container{
+    
+    padding: 0px 144px;
+}
+.clientText h3 {
+    font-weight: 600;
+    font-size: 36px;
+    padding-top: 30px;
+    line-height: 122%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+}
+.clientText p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--neutral-grey);
+}
+.clientImg{
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 0;
+}
+.Vector{
+    background-color: #18191f;
+}
+/* client and */
+
+/* community start */
+#community{
+    background-color: var(--neutral-white);
+}
+.communityText h2{
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 122%;
+  text-align: center;
+  color: var(--neutral-d-grey);
+}
+.communityText p{
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  text-align: center;
+  padding-top: 15px;
+  color: var(--neutral-grey);
+}
+.communityCard{
+    display: flex;
+    padding-top: 50px;
+    
+}
+.card {
+    border-radius: 8px;
+    padding: 24px 32px;
+    width: 299px;
+    height: 260px;
+    padding-top: 20px;
+    box-shadow: 0 2px 4px 0 rgba(171, 190, 209, 0.2);
+    background: var(--neutral-white);
+
+}
+.card img{
+   margin-left: 80px;
+
+}
+.card h4{
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 129%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+}
+.card p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    text-align: center;
+    color: var(--neutral-grey);
+}
+/* community and */
+
+/* spending start */
+#spending{
+    padding-top: 50px;
+    background-color: var(--neutral-white);
+}
+.spendingText h2{
+    font-weight: 600;
+   font-size: 36px;
+   line-height: 122%;
+
+   color: var(--neutral-d-grey);
+}
+.spendingText p{
+    font-weight: 400;
+     font-size: 14px;
+     line-height: 143%;
+     margin-top: 15px;
+     color: var(--neutral-grey);
+}
+/* spending and */
+
+/* business start */
+#business{
+    background-color: var(--neutral-silver);
+    padding: 40px;
+}
+.business-location{
+    display: flex;
+    width: 30%;
+}
+.businessText{
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 192%;
+    color: var(--neutral-d-grey);
+    width: 70%;
+}
+.businessText p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #18191f;
+}
+.location{
+    display: flex;
+    padding: 25px;
+
+}
+.location p{
+    color: var(--neutral-d-grey);
+}
+.location img{
+   padding:0 10px;
+}
+
+/* business and */
+
+/*design start */
+#design{
+    padding-top: 50px;
+    background-color: var(--neutral-white);
+}
+.designText h2{
+    font-weight: 600;
+   font-size: 36px;
+   line-height: 122%;
+
+   color: var(--neutral-d-grey);
+}
+.designText p{
+    font-weight: 400;
+     font-size: 14px;
+     line-height: 143%;
+     margin-top: 15px;
+     color: var(--neutral-grey);
+}
+/*design  and */
+/* Smith start */
+#Smith{
+    align-items: center;
+    background-color: var(--neutral-silver);
+    padding: 15px 0;
+}
+.SmithImg{
+    width: 30%;
+}
+.SmithImg img{
+    width: 100%;
+}
+.SmithText{
+    width: 70%;
+    padding: 60px;
+text-align: justify;
+}
+.SmithText p{
+   margin: 10px 0; 
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+margin-top: 5px;
+
+color: var(--neutral-grey);
+}
+.SmithText a{
+    
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--brand-primary);
+}
+.meet{
+    color: var(--brand-primary);
+}
+/* Smith and */
+
+/* marketing start */
+#Marketing{
+    background-color: var(--neutral-white);
+    padding: 45px 0;
+}
+.marketingText h2{
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 122%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+
+}
+.marketingText p{
+     font-weight: 400;
+     padding: 15px 0;
+     font-size: 16px;
+     line-height: 150%;
+     text-align: center;
+     color: var(--neutral-grey);
+    }
+.marketingImg{
+    padding: 30px 15px;
+} 
+    
+/* marketing and */
+/* suscipit start */
+#pit{
+    background-color: var(--neutral-silver);
+    padding: 40px;
+}
+.pitText h2{
+    padding: 32px 0;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 119%;
+    text-align: center;
+    color: var(--neutral-black);
+}
+.pitText a{
+    align-items: center;
+    margin-left: 45%;
+    
+}
+/* pit and */
+
+/* footer start */
+footer{
+    background-color: var(--neutral-black);
+    color: var(--neutral-white);
+    padding: 60px;
+}
+.footer-1st p{
+
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    color: var(--neutral-silver);
+    padding: 20px 0;
+}
+
+.footerCenter h2{ 
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--neutral-white);
+    padding-bottom: 20px;
+     
+}
+.footerCenter ul li {
+padding: 6px 0;
+font-weight: 400;
+font-size: 14px;
+line-height: 143%;
+color: var(--neutral-silver);
+}
+
+.footer h2{
+    padding-bottom:20px ;
+    
+}
+.footer input{
+    border-radius: 8px;
+    width: 255px;
+    height: 40px;
+    background: var(--neutral-silver);
+    opacity: 0.2;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+   
+}
+
+/* footer and */
